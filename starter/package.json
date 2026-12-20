@@ -1,0 +1,15 @@
+{
+  "name": "ai-native-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-Native開発ガイドブックのスターター（依存ゼロ・Node組み込みテスト）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "verify": "node --test"
+  }
+}
